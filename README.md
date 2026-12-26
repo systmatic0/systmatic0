@@ -15,5 +15,3 @@ My work is at [bizarrelabs.one ↗](https://bizarrelabs.one).
 
 - **[Moon Design System ↗](https://bizarrelabs.one/docs/moon)**: an open-source design system across Figma, CSS, React and LiveView. I led the Figma side.
 - **[Fudy Order & Pay ↗](https://bizarrelabs.one/docs/fudy)**: QR ordering for restaurants and bars. I led the product design.
-
-I build my personal projects with Claude Code.
